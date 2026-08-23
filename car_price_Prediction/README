@@ -1,0 +1,51 @@
+# 🚗 Car Price Prediction
+
+A beginner-friendly machine learning regression project exploring car price prediction and comparing multiple regression models.
+
+## 📌 Project Objective
+
+The goal of this project is to predict the selling price of a car based on features such as brand, year, engine size, fuel type, transmission type, mileage, condition, and model.
+
+## 🛠️ Technologies Used
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## 🤖 Machine Learning Models
+
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+
+## 📊 Project Workflow
+
+1. Data loading
+2. Data exploration
+3. Data cleaning
+4. Exploratory data analysis
+5. Feature encoding
+6. Train-test split
+7. Model training
+8. Model evaluation
+9. Feature importance analysis
+
+## 📈 Evaluation
+
+The models were evaluated using:
+
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- R² Score
+
+## 🚧 Future Improvements
+
+- Use a larger and more realistic dataset
+- Perform hyperparameter tuning
+- Explore additional regression models
+- Improve feature engineering
+- Build a simple prediction interface or dashboard
